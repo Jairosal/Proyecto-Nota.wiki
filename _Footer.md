@@ -1,12 +1,12 @@
 Tablero de la historia (Storyboard): Crear una narrativa visual que muestre cómo un estudiante interactuaría con el sistema desde el inicio hasta el final. Esto ayuda a visualizar el flujo y detectar posibles problemas.
 
 
-Identifica los pasos clave: Antes de comenzar a crear el tablero, pensar en los pasos esenciales que un estudiante seguirá al usar tu sistema. Por ejemplo:
+Identifica los pasos clave: Antes de comenzar a crear el tablero, pensar en los pasos esenciales que un estudiante seguirá al usar el sistema. Por ejemplo:
 Iniciar sesión en la plataforma.
 Ver las notas actuales.
 Recibir mensajes motivacionales.
 Registrar nuevas calificaciones.
-Dibuja un tablero o pizarra: Puedes usar papel y lápiz o una herramienta digital para crear tu tablero. Imagina que estás diseñando un flujo de usuario en una pizarra grande. Divide el espacio en columnas para representar diferentes etapas o pantallas.
+Dibujar un tablero o pizarra: Puedes usar papel y lápiz o una herramienta digital para crear tu tablero. Imagina que estás diseñando un flujo de usuario en una pizarra grande. Divide el espacio en columnas para representar diferentes etapas o pantallas.
 Columnas y tarjetas: Crea columnas para cada paso importante. Por ejemplo:
 Inicio de sesión
 Ver notas
