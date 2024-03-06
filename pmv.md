@@ -1,0 +1,1 @@
+El proyecto va dirigido para estudiantes, permite registrarse, ingresar notas, calcular el promedio de todas las notas y arrojar un mensaje motivacional predefinidos.
